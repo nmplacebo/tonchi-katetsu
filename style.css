@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(88%,1080px);background:#faf9f4;color:#153d40;font:16px/1.85 Arial,"Yu Gothic",sans-serif}
+header,nav,.book{display:flex;align-items:center;gap:clamp(16px,3vw,42px)}
+header{justify-content:space-between;padding:24px 0;border-bottom:2px solid}
+strong,h1,h2,h3{font-family:Georgia,"Yu Mincho",serif}
+strong{font-size:22px}
+nav,footer,aside{font-size:14px}
+a{color:inherit;text-decoration:none}
+a:hover,.out{text-decoration:underline;text-underline-offset:6px}
+.out,small{color:#994221;font-weight:bold;font-size:14px}
+small{letter-spacing:.14em;font-size:12px}
+section{display:grid;grid-template-columns:1fr 4fr;gap:4%;border-bottom:1px solid #a7b8b4;padding:52px 0}
+.intro{grid-template-columns:2fr 1fr;align-items:center;padding:70px 0;background:linear-gradient(90deg,transparent,#e7efea)}
+svg{width:100%;color:#217574}
+h1{font-size:clamp(28px,4vw,48px);line-height:1.48;margin:20px 0;letter-spacing:.025em}
+:lang(en) h1{line-height:1.16;letter-spacing:-.02em}
+h2,h3{margin:0;font-size:24px;line-height:1.6}
+p{max-width:38em;color:#415657;margin:12px 0 20px}
+img{width:clamp(115px,14vw,164px);box-shadow:4px 8px 15px #153d4026}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6%}
+aside{background:#e7efea;padding:14px 20px}
+footer{padding:28px 0}
+@media(max-width:760px){
+section,.pair{display:block}section,.intro{padding:32px 0}
+h2{margin-bottom:20px}svg{display:none}.intro{background:none}
+header{flex-wrap:wrap;gap:8px}strong{font-size:18px}
+.book{align-items:flex-start}h3{font-size:20px}p{font-size:15px}
+img{width:24%}article{margin-bottom:24px}
+}
+
+strong{letter-spacing:.06em;font-size:clamp(21px,3vw,30px)}
+strong:before{content:"";display:inline-block;width:.56em;height:.56em;border:1.5px solid;border-radius:50%;box-shadow:.34em 0 0 -1px #faf9f4,.34em 0 #ac482a;margin-right:.65em}
+#about p{max-width:42em}
+b{color:#994221;white-space:nowrap}
+@media(max-width:760px){nav{width:100%;justify-content:space-between;gap:4px;font-size:13px}.intro h1{font-size:clamp(21px,7vw,36px)}.intro small{letter-spacing:.04em}section{padding:30px 0}}
+
+.intro h1{font-size:clamp(22px,3.45vw,44px);text-wrap:balance}
+@media(max-width:760px){.intro h1{font-size:clamp(18px,6.45vw,36px)}}
