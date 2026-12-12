@@ -36,3 +36,9 @@ b{color:#994221;white-space:nowrap}
 
 .intro h1{font-size:clamp(22px,3.45vw,44px);text-wrap:balance}
 @media(max-width:760px){.intro h1{font-size:clamp(18px,6.45vw,36px)}}
+
+.titles{min-width:0}
+.book+.book{margin-top:36px;padding-top:36px;border-top:1px solid #ccd5cf}
+.book img{flex:none;height:auto}
+.subtitle{line-height:1.55;font-weight:600;margin-top:4px}
+@media(max-width:600px){.book{display:flow-root}.book img{float:left;width:26%;margin:4px 16px 12px 0}.book p{clear:both;padding-top:12px}.book h3{line-height:1.35}.subtitle{font-size:15px}}
